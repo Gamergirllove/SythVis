@@ -1,0 +1,2 @@
+# SythVis
+Synth visualization 
